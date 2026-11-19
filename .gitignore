@@ -1,6 +1,7 @@
 *.js
 !/lambda/BasicAuth/index.js
 !jest.config.js
+!/front-sample-project/webpack.config.js
 *.d.ts
 node_modules
 .DS_Store
