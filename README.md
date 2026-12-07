@@ -59,6 +59,10 @@ cdk_typescript
 │       ├── src
 │       │   ├── index.ts
 │       │   └── saySomething.ts
+│       ├── package.json
+│       ├── package-lock.json  # CodeBuild は npm ci で入れるため必須
+│       ├── tsconfig.json
+│       └── webpack.config.js
 ├── test                 # jestによるインフラテスト用
 │   └── app.test.ts
 ├── .gitignore
