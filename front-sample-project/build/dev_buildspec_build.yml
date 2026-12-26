@@ -3,7 +3,7 @@ version: 0.2
 phases:
   install:
     runtime-versions:
-      nodejs: 24
+      nodejs: 24.24.0
     commands:
       - "echo update npm..."
       - "npm install -g"
